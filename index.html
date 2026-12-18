@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Mate Nate</title>
+<link rel="icon" href="uploads/logo-1784292525178.webp">
+<script src="./support.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#f97316"></rect><text x="50" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="30" fill="#fdf4e7">MMN</text></svg></template>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600;700&amp;family=Kanit:ital,wght@1,800;1,900&amp;family=Anuphan:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Komika Axis'; src: url('uploads/KOMIKAX_.ttf') format('truetype'); font-weight: normal; font-style: normal; }
+body { margin:0; background:#fdf4e7; font-family:'Mitr',sans-serif; color:#292018; }
+a { color:#f97316; text-decoration:none; }
+a:hover { color:#dc2626; }
+input, textarea { font-family:'Anuphan',sans-serif; }
+</style>
+<style>
+/* ===== Mobile layout (มือถือ) — desktop unchanged ===== */
+.mmn-root { overflow-x: clip; }
+@media (max-width: 768px) {
+  .mmn-header { padding: 8px 14px !important; gap: 10px !important; row-gap: 6px !important; }
+  .mmn-header > div:first-child { gap: 10px !important; }
+  .mmn-logo { width: 36px !important; height: 36px !important; border-radius: 10px !important; box-shadow: 3px 3px 0 #f97316 !important; }
+  .mmn-brand { font-size: 17px !important; }
+  .mmn-nav { display: none !important; }
+  .mmn-right { gap: 8px !important; }
+  .mmn-lang { font-size: 12px !important; border-width: 1.5px !important; }
+  .mmn-lang > div { padding: 4px 10px !important; }
+  .mmn-burger { display: flex !important; }
+  .mmn-menu { display: flex !important; }
+  .mmn-menu > div { padding: 12px 16px !important; border-radius: 12px !important; text-align: center; }
+  .mmn-hero { aspect-ratio: 4 / 3 !important; }
+  .mmn-dots { right: 10px !important; gap: 8px !important; }
+  .mmn-hero-sec { padding: 36px 18px 40px !important; }
+  .mmn-kicker { font-size: 13px !important; margin-bottom: 16px !important; }
+  .mmn-hero-title { font-size: 36px !important; line-height: 1.3 !important; letter-spacing: 0 !important; }
+  .mmn-hero-sub { font-size: 16px !important; margin: 16px 0 24px !important; }
+  .mmn-cta-row { gap: 10px !important; width: 100%; }
+  .mmn-cta { font-size: 16px !important; padding: 12px 22px !important; }
+  .mmn-stats { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px !important; padding: 22px 16px !important; }
+  .mmn-stat > div:first-child { font-size: 30px !important; }
+  .mmn-stat > div:last-child { font-size: 13px !important; }
+  .mmn-sec-head { padding: 30px 18px 18px !important; }
+  .mmn-h1 { font-size: 38px !important; line-height: 1.25 !important; }
+  .mmn-sec-head > div:not(.mmn-h1) { font-size: 16px !important; }
+  .mmn-px { padding-left: 16px !important; padding-right: 16px !important; }
+  .mmn-products { gap: 22px !important; }
+  .mmn-reviews { padding: 40px 16px 44px !important; }
+  .mmn-gallery-sec { padding: 4px 16px 44px !important; }
+  .mmn-gallery { column-count: 2 !important; column-gap: 14px !important; }
+  .mmn-gallery > div { margin-bottom: 14px !important; box-shadow: 3px 3px 0 #292018 !important; border-radius: 14px !important; }
+  .mmn-h2 { font-size: 28px !important; margin-bottom: 24px !important; }
+  .mmn-review-grid { gap: 18px !important; }
+  .mmn-review-grid > div { padding: 20px !important; }
+  .mmn-team-wrap { padding: 18px 12px !important; }
+  .mmn-box { border-radius: 22px !important; box-shadow: 5px 5px 0 #f47b20 !important; }
+  .mmn-nate { padding: 0 12px !important; gap: 24px !important; justify-content: center; }
+  .mmn-nate-card { width: 100% !important; max-width: 300px; }
+  .mmn-nate-bio { min-width: 0 !important; flex: 1 1 100% !important; }
+  .mmn-bio { font-size: 17px !important; line-height: 1.75 !important; }
+  .mmn-zone { padding: 24px 12px 26px !important; border-radius: 22px !important; box-shadow: 5px 5px 0 #f47b20 !important; }
+  .mmn-zone > div:first-child { font-size: 22px !important; margin-bottom: 18px !important; }
+  .mmn-people { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 16px 12px !important; margin-bottom: 20px !important; }
+  .mmn-people > div { box-shadow: 4px 4px 0 #f97316 !important; border-radius: 16px !important; }
+  .mmn-people > div > div:last-child { padding: 10px 8px 12px !important; }
+  .mmn-people [style*="font:700 22px"] { font-size: 16px !important; }
+  .mmn-people [style*="font:600 15px"] { font-size: 11px !important; padding: 3px 9px !important; }
+  .mmn-role { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; box-sizing: border-box; }
+  .mmn-people .mmn-role { font-size: 12px !important; padding: 3px 8px !important; letter-spacing: -0.2px; }
+  .mmn-role .r-full { display: none; }
+  .mmn-role .r-short { display: inline !important; }
+  .mmn-contact-col { min-width: 0 !important; flex: 1 1 100% !important; }
+  .mmn-card { padding: 22px !important; }
+}
+@media (max-width: 400px) {
+  .mmn-brand { font-size: 15px !important; }
+  .mmn-hero-title { font-size: 30px !important; }
+  .mmn-h1 { font-size: 32px !important; }
+  .mmn-people { gap: 14px 10px !important; }
+}
+.mmn-role .r-short { display: none; }
+</style>
+</helmet>
+<div class="mmn-root" style="background:#fdf4e7; color:#292018;">
+
+<div class="mmn-header" style="display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; padding:18px 48px; position:sticky; top:0; background:#fdf4e7; z-index:50; border-bottom:2px solid #292018;">
+  <div style="display:flex; align-items:center; gap:14px; cursor:pointer;" onClick="{{ goHome }}">
+    <img class="mmn-logo" src="uploads/logo-1784292525178.webp" alt="My Mate Nate" style="width:50px; height:50px; border-radius:14px; object-fit:cover; transform:rotate(-4deg); box-shadow:4px 4px 0 #f97316;">
+    <div class="mmn-brand" style="font:700 21px 'Mitr';">My Mate Nate</div>
+  </div>
+  <div class="mmn-nav" style="display:flex; gap:6px; font:500 16px 'Mitr'; white-space:nowrap; flex-wrap:nowrap; flex:1 1 auto; justify-content:center; min-width:260px; background:#fdf4e7;">
+    <div style="{{ navHomeStyle }}" onClick="{{ goHome }}">{{ t.navHome }}</div>
+    <div style="{{ navShopStyle }}" onClick="{{ goShop }}">{{ t.navShop }}</div>
+    <div style="{{ navTeamStyle }}" onClick="{{ goTeam }}">{{ t.navTeam }}</div>
+    <div style="{{ navContactStyle }}" onClick="{{ goContact }}">{{ t.navContact }}</div>
+  </div>
+  <div class="mmn-right" style="display:flex; align-items:center; gap:14px;">
+    <div class="mmn-lang" style="display:flex; border:2px solid #292018; border-radius:99px; overflow:hidden; font:600 14px 'Mitr';">
+      <div style="{{ thBtnStyle }}" onClick="{{ langTh }}">ไทย</div>
+      <div style="{{ enBtnStyle }}" onClick="{{ langEn }}">EN</div>
+    </div>
+    <button type="button" class="mmn-burger" aria-label="{{ menuLabel }}" onClick="{{ toggleMenu }}" style="display:none; width:40px; height:40px; align-items:center; justify-content:center; background:#292018; color:#fdf4e7; border:2px solid #292018; border-radius:12px; font:700 20px 'Mitr'; cursor:pointer; padding:0;">{{ menuIcon }}</button>
+  </div>
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="mmn-menu" style="display:none; flex:1 1 100%; flex-direction:column; gap:6px; padding:6px 0 4px; font:500 17px 'Mitr';">
+      <div style="{{ navHomeStyle }}" onClick="{{ goHome }}">{{ t.navHome }}</div>
+      <div style="{{ navShopStyle }}" onClick="{{ goShop }}">{{ t.navShop }}</div>
+      <div style="{{ navTeamStyle }}" onClick="{{ goTeam }}">{{ t.navTeam }}</div>
+      <div style="{{ navContactStyle }}" onClick="{{ goContact }}">{{ t.navContact }}</div>
+    </div>
+  </sc-if>
+</div>
+
+<!-- ================= HOME ================= -->
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<div data-screen-label="Home">
+  <div class="mmn-hero" style="position:relative; aspect-ratio:16/9; overflow:hidden; background:#292018;">
+    <!-- SLIDE 1: Tour --><div style="{{ s0 }}"><img src="uploads/hero-1-tour.webp" alt="1.Tour" style="width:100%; height:100%; object-fit:cover; object-position:center center;"></div>
+    <!-- SLIDE 2: Thai boxing --><div style="{{ s1 }}"><img src="uploads/hero-2-boxing-v2.webp" alt="2.Thai boxing" style="width:100%; height:100%; object-fit:cover; object-position:center 35%;"></div>
+    <!-- SLIDE 3: Mount --><div style="{{ s2 }}"><img src="uploads/hero-3-mount.webp" alt="3.Mount" style="width:100%; height:100%; object-fit:cover; object-position:center center;"></div>
+    <!-- SLIDE 4: Marathon --><div style="{{ s3 }}"><img src="uploads/hero-4-marathon.webp" alt="4.Marathon" style="width:100%; height:100%; object-fit:cover; object-position:center center;"></div>
+    <!-- SLIDE 5: Trip --><div style="{{ s4 }}"><img src="uploads/web-hero-5-trip.webp" alt="5.Trip" style="width: 100%; height: 100%; object-fit: contain; object-position: center center"></div>
+    <div class="mmn-dots" style="position:absolute; top:50%; right:18px; transform:translateY(-50%); display:flex; flex-direction:column; align-items:center; gap:12px; z-index:3;">
+      <div style="width:30px; height:30px; border-radius:50%; background:rgba(0,0,0,0.35); color:#fff; display:flex; align-items:center; justify-content:center; font:700 13px 'Mitr'; cursor:pointer; margin-bottom:4px;" onClick="{{ togglePause }}">{{ pauseIcon }}</div>
+      <sc-for list="{{ heroDots }}" as="d" hint-placeholder-count="6">
+        <div style="width:18px; height:18px; cursor:pointer; display:flex; align-items:center; justify-content:center;" onClick="{{ d.onClick }}">
+          <sc-if value="{{ d.active }}" hint-placeholder-val="{{ false }}">
+            <svg width="18" height="18" viewBox="0 0 18 18" style="transform:rotate(-90deg);">
+              <circle cx="9" cy="9" r="7" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2"></circle>
+              <circle cx="9" cy="9" r="7" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="{{ d.circumference }}" stroke-dashoffset="{{ d.offset }}" stroke-linecap="round"></circle>
+            </svg>
+          </sc-if>
+          <sc-if value="{{ !d.active }}" hint-placeholder-val="{{ true }}">
+            <div style="width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,0.6);"></div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <div class="mmn-hero-sec" style="padding:56px 48px; display:flex; flex-direction:column; align-items:center; text-align:center; background-color:#f4efe6; background-image:linear-gradient(rgba(41,32,24,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(41,32,24,0.06) 1px, transparent 1px); background-size:34px 34px;">
+    <div class="mmn-kicker" style="display:inline-block; background:#f97316; color:#fff; font:600 15px 'Komika Axis', 'Mitr', sans-serif; padding:7px 18px; border-radius:99px; margin-bottom:22px;">{{ t.heroKicker }}</div>
+    <div class="mmn-hero-title" style="font:900 italic 66px/1.7 'Komika Axis', 'Kanit', sans-serif; text-transform:uppercase; letter-spacing:-1px; text-wrap:balance; max-width:820px;">{{ t.heroTitle1 }}<br><span style="color:#f97316;">{{ t.heroTitle2 }}</span></div>
+    <div class="mmn-hero-sub" style="font:400 20px/1.6 'Anuphan'; color:#6b5d4f; margin:22px 0 30px; max-width:640px; text-wrap:pretty;">{{ t.heroSub }}</div>
+    <div class="mmn-cta-row" style="display:flex; gap:16px; flex-wrap:wrap; justify-content:center;">
+      <div class="mmn-cta" style="background:#292018; color:#fff; font:600 19px 'Mitr'; padding:15px 38px; border-radius:99px; cursor:pointer;" style-hover="background:#f97316;" onClick="{{ goTeam }}">{{ t.ctaMeet }}</div>
+      <a class="mmn-cta" href="https://www.youtube.com/MyMateNate" target="_blank" style="background:transparent; color:#292018; font:600 19px 'Mitr'; padding:14px 30px; border-radius:99px; border:2px solid #292018; display:inline-block;" style-hover="background:#292018; color:#fff;">▶ {{ t.ctaYt }}</a>
+    </div>
+  </div>
+
+  <div class="mmn-stats" style="background:#fbbf24; border-top:2px solid #292018; border-bottom:2px solid #292018; display:flex; justify-content:space-around; flex-wrap:wrap; gap:20px; padding:30px 48px;">
+    <div class="mmn-stat" style="text-align:center;"><div style="font:700 42px 'Mitr';">15.5M</div><div style="font:500 15px 'Anuphan';">{{ t.statSubs }}</div></div>
+    <div class="mmn-stat" style="text-align:center;"><div style="font:700 42px 'Mitr';">5.0B</div><div style="font:500 15px 'Anuphan';">{{ t.statViews }}</div></div>
+    <div class="mmn-stat" style="text-align:center;"><div style="font:700 42px 'Mitr';">1,600+</div><div style="font:500 15px 'Anuphan';">{{ t.statVideos }}</div></div>
+    <div class="mmn-stat" style="text-align:center;"><div style="font:700 42px 'Mitr';">2014</div><div style="font:500 15px 'Anuphan';">{{ t.statSince }}</div></div>
+  </div>
+</div>
+</sc-if>
+
+<!-- ================= SHOP ================= -->
+<sc-if value="{{ isShop }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Shop">
+  <div style="position:relative; border-bottom:2px solid #292018; aspect-ratio:16/9; overflow:hidden;">
+    <div style="position:absolute; inset:0; opacity:{{ shopSlideOpacity0 }}; transition:opacity 0.8s ease; pointer-events:{{ shopSlidePointer0 }};">
+      <img src="uploads/shop-banner-1-flavors.webp" alt="MySnaxx ทุกรส" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div style="position:absolute; inset:0; opacity:{{ shopSlideOpacity1 }}; transition:opacity 0.8s ease; pointer-events:{{ shopSlidePointer1 }};">
+      <img src="uploads/shop-banner-3-flavors4.webp" alt="MySnaxx มันฝรั่ง 4 รส" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div style="position:absolute; inset:0; opacity:{{ shopSlideOpacity2 }}; transition:opacity 0.8s ease; pointer-events:{{ shopSlidePointer2 }};">
+      <img src="uploads/shop-banner-4-jelly.webp" alt="MySnaxx Jelly ผลไม้รวม" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div style="position:absolute; inset:0; opacity:{{ shopSlideOpacity3 }}; transition:opacity 0.8s ease; pointer-events:{{ shopSlidePointer3 }};">
+      <img src="uploads/shop-banner-5-nate-jelly.webp" alt="เนทกับ MySnaxx Jelly" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="mmn-dots" style="position:absolute; top:50%; right:18px; transform:translateY(-50%); display:flex; flex-direction:column; align-items:center; gap:12px; z-index:3;">
+      <div style="width:30px; height:30px; border-radius:50%; background:rgba(0,0,0,0.35); color:#fff; display:flex; align-items:center; justify-content:center; font:700 13px 'Mitr'; cursor:pointer; margin-bottom:4px;" onClick="{{ toggleShopPause }}">{{ shopPauseIcon }}</div>
+      <sc-for list="{{ shopDots }}" as="d" hint-placeholder-count="2">
+        <div style="{{ d.wrapStyle }}" onClick="{{ d.onClick }}">
+          <sc-if value="{{ d.active }}" hint-placeholder-val="{{ false }}">
+            <svg width="18" height="18" viewBox="0 0 18 18" style="transform:rotate(-90deg);">
+              <circle cx="9" cy="9" r="7" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2"></circle>
+              <circle cx="9" cy="9" r="7" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="{{ d.circumference }}" stroke-dashoffset="{{ d.offset }}" stroke-linecap="round"></circle>
+            </svg>
+          </sc-if>
+          <sc-if value="{{ !d.active }}" hint-placeholder-val="{{ true }}">
+            <div style="{{ d.dotStyle }}"></div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  <div class="mmn-sec-head" style="text-align:center; padding:40px 48px 24px;">
+    <div class="mmn-h1" style="font:700 64px 'Mitr';">{{ t.shopTitle }}</div>
+    <div style="font:400 19px 'Anuphan'; color:#6b5d4f; margin-top:10px;">{{ t.shopSub }}</div>
+  </div>
+  <div class="mmn-px" style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap; padding:0 48px 28px;">
+    <div style="background:#292018; color:#fff; font:600 16px 'Mitr'; padding:9px 24px; border-radius:99px; border:2px solid #292018;">{{ t.catAll }}</div>
+  </div>
+  <div class="mmn-px" style="padding:0 48px 48px;">
+    <!-- Product grid: 5 cards, written out directly so name/desc/price are plain text you can click and edit in the visual editor -->
+    <div class="mmn-products" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:28px; max-width:1200px; margin:0 auto;">
+      <!-- Product 1: BARBEQUE -->
+      <div style="border:2px solid #292018; border-radius:20px; overflow:hidden; background:#fff; box-shadow:6px 6px 0 #292018; transform:rotate(-1deg); position:relative;">
+        <div style="position:absolute; top:14px; right:14px; background:#dc2626; color:#fff; font:600 14px 'Mitr'; padding:5px 14px; border-radius:99px; border:2px solid #292018; transform:rotate(6deg); z-index:2;">{{ badgeBestseller }}</div>
+        <div style="height:240px; background:#fff; display:flex; align-items:center; justify-content:center; border-bottom:2px solid #292018; overflow:hidden;"><img src="uploads/product-barbeque.webp" alt="MySnaxx BARBEQUE" style="width: 256px; height: 256px; object-fit: contain"></div>
+        <div style="padding:20px 22px;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx รส BARBEQUE</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">มันฝรั่งแผ่นหยักทอดกรอบ รสบาร์บีคิว 50 กรัม</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx BARBEQUE Flavor</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">Crinkle-cut potato chips, barbeque flavor, 50 g</div></sc-if>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;"><div style="font:700 24px 'Mitr'; color:#dc2626;">฿35</div><div style="background:#f97316; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; border:2px solid #292018; cursor:pointer;" style-hover="transform:translate(1px,1px);" onClick="{{ buyNow }}">{{ t.buyVia }}</div></div>
+        </div>
+      </div>
+      <!-- Product 2: SEA SALT -->
+      <div style="border:2px solid #292018; border-radius:20px; overflow:hidden; background:#fff; box-shadow:6px 6px 0 #292018; transform:rotate(1deg); position:relative;">
+        <div style="height:240px; background:#fff; display:flex; align-items:center; justify-content:center; border-bottom:2px solid #292018; overflow:hidden;"><img src="uploads/product-sea-salt.webp" alt="MySnaxx SEA SALT" style="width:240px; height:240px; object-fit:contain;"></div>
+        <div style="padding:20px 22px;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx รส SEA SALT</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">มันฝรั่งแผ่นหยักทอดกรอบ รสเกลือทะเล 50 กรัม</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx SEA SALT Flavor</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">Crinkle-cut potato chips, sea salt flavor, 50 g</div></sc-if>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;"><div style="font:700 24px 'Mitr'; color:#dc2626;">฿35</div><div style="background:#f97316; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; border:2px solid #292018; cursor:pointer;" style-hover="transform:translate(1px,1px);" onClick="{{ buyNow }}">{{ t.buyVia }}</div></div>
+        </div>
+      </div>
+      <!-- Product 3: SOUR CREAM CHEESE -->
+      <div style="border:2px solid #292018; border-radius:20px; overflow:hidden; background:#fff; box-shadow:6px 6px 0 #292018; transform:rotate(-1deg); position:relative;">
+        <div style="height:240px; background:#fff; display:flex; align-items:center; justify-content:center; border-bottom:2px solid #292018; overflow:hidden;"><img src="uploads/product-sour-cream-cheese-v3.webp" alt="MySnaxx SOUR CREAM CHEESE" style="width:240px; height:240px; object-fit:contain;"></div>
+        <div style="padding:20px 22px;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx รส SOUR CREAM CHEESE</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">มันฝรั่งแผ่นหยักทอดกรอบ รสชาวครีมชีส 50 กรัม</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx SOUR CREAM CHEESE Flavor</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">Crinkle-cut potato chips, sour cream &amp; cheese flavor, 50 g</div></sc-if>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;"><div style="font:700 24px 'Mitr'; color:#dc2626;">฿35</div><div style="background:#f97316; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; border:2px solid #292018; cursor:pointer;" style-hover="transform:translate(1px,1px);" onClick="{{ buyNow }}">{{ t.buyVia }}</div></div>
+        </div>
+      </div>
+      <!-- Product 4: NORI SEAWEED -->
+      <div style="border:2px solid #292018; border-radius:20px; overflow:hidden; background:#fff; box-shadow:6px 6px 0 #292018; transform:rotate(1deg); position:relative;">
+        <div style="height:240px; background:#fff; display:flex; align-items:center; justify-content:center; border-bottom:2px solid #292018; overflow:hidden;"><img src="uploads/product-nori-seaweed.webp" alt="MySnaxx NORI SEAWEED" style="width: 414px; height: 476px; object-fit: contain"></div>
+        <div style="padding:20px 22px;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx รส NORI SEAWEED</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">มันฝรั่งแผ่นหยักทอดกรอบ รสโนริสาหร่าย 50 กรัม</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx NORI SEAWEED Flavor</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">Crinkle-cut potato chips, nori seaweed flavor, 50 g</div></sc-if>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;"><div style="font:700 24px 'Mitr'; color:#dc2626;">฿35</div><div style="background:#f97316; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; border:2px solid #292018; cursor:pointer;" style-hover="transform:translate(1px,1px);" onClick="{{ buyNow }}">{{ t.buyVia }}</div></div>
+        </div>
+      </div>
+      <!-- Product 5: Jelly -->
+      <div style="border:2px solid #292018; border-radius:20px; overflow:hidden; background:#fff; box-shadow:6px 6px 0 #292018; transform:rotate(-1deg); position:relative;">
+        <div style="position:absolute; top:14px; right:14px; background:#dc2626; color:#fff; font:600 14px 'Mitr'; padding:5px 14px; border-radius:99px; border:2px solid #292018; transform:rotate(6deg); z-index:2;">{{ badgeNew }}</div>
+        <div style="height:240px; background:#fff; display:flex; align-items:center; justify-content:center; border-bottom:2px solid #292018; overflow:hidden;"><img src="uploads/product-jelly.webp" alt="MySnaxx Jelly" style="width:240px; height:240px; object-fit:contain;"></div>
+        <div style="padding:20px 22px;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx Jelly รวมผลไม้</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">เยลลี่ผสมวิตามิน A+C+E รวมผลไม้ 40 กรัม</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:600 20px 'Mitr'; text-wrap:pretty;">MySnaxx Jelly Mixed Fruit</div><div style="font:400 15px 'Anuphan'; color:#6b5d4f; margin-top:4px; text-wrap:pretty;">Vitamin A+C+E jelly, mixed fruit, 40 g</div></sc-if>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;"><div style="font:700 24px 'Mitr'; color:#dc2626;">฿39</div><div style="background:#f97316; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; border:2px solid #292018; cursor:pointer;" style-hover="transform:translate(1px,1px);" onClick="{{ buyNow }}">{{ t.buyVia }}</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mmn-gallery-sec" style="padding:8px 48px 64px;">
+    <div class="mmn-h2" style="font:700 42px 'Mitr'; text-align:center; margin-bottom:8px;">{{ t.galleryTitle }} 📸</div>
+    <div style="font:400 19px 'Anuphan'; color:#6b5d4f; text-align:center; margin-bottom:32px;">{{ t.gallerySub }}</div>
+    <div class="mmn-gallery" style="column-count:3; column-gap:28px; max-width:1000px; margin:0 auto;">
+      <div style="break-inside:avoid; margin:0 0 24px; border:2px solid #292018; border-radius:18px; overflow:hidden; box-shadow:6px 6px 0 #292018; transform:rotate(-1.5deg); "><img src="uploads/snaxx-photo-1.webp" alt="เนทถือ MySnaxx Jelly บนพื้นเหลือง" loading="lazy" style="width:100%; height:auto; display:block;"></div>
+      <div style="break-inside:avoid; margin:0 0 24px; border:2px solid #292018; border-radius:18px; overflow:hidden; box-shadow:6px 6px 0 #292018; transform:rotate(1deg); "><img src="uploads/snaxx-photo-2.webp" alt="เนทถือ MySnaxx Jelly บนพื้นแดง" loading="lazy" style="width:100%; height:auto; display:block;"></div>
+      <div style="break-inside:avoid; margin:0 0 24px; border:2px solid #292018; border-radius:18px; overflow:hidden; box-shadow:6px 6px 0 #292018; transform:rotate(-0.5deg); "><img src="uploads/snaxx-photo-3.webp" alt="เนทถือ MySnaxx 3 รส" loading="lazy" style="width:100%; height:auto; display:block;"></div>
+      <div style="break-inside:avoid; margin:0 0 24px; border:2px solid #292018; border-radius:18px; overflow:hidden; box-shadow:6px 6px 0 #292018; transform:rotate(1.5deg); "><img src="uploads/snaxx-photo-4.webp" alt="เนทชู MySnaxx Sea Salt และ Barbeque" loading="lazy" style="width:100%; height:auto; display:block;"></div>
+      <div style="break-inside:avoid; margin:0 0 24px; border:2px solid #292018; border-radius:18px; overflow:hidden; box-shadow:6px 6px 0 #292018; transform:rotate(1deg); "><img src="uploads/snaxx-photo-5.webp" alt="เนทถือ MySnaxx สองมือ" loading="lazy" style="width:100%; height:auto; display:block;"></div>
+      <div style="break-inside:avoid; margin:0 0 24px; border:2px solid #292018; border-radius:18px; overflow:hidden; box-shadow:6px 6px 0 #292018; transform:rotate(-1.5deg); "><img src="uploads/snaxx-photo-6.webp" alt="เนทถือ MySnaxx Jelly ในเสื้อแจ็กเก็ต" loading="lazy" style="width:100%; height:auto; display:block;"></div>
+    </div>
+  </div>
+
+  <div class="mmn-reviews" style="padding:56px 48px 64px; background:#292018;">
+    <div class="mmn-h2" style="font:700 42px 'Mitr'; text-align:center; margin-bottom:36px; color:#fdf4e7;">{{ t.reviewsTitle }} 💬</div>
+  <div class="mmn-review-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; max-width:1200px; margin:0 auto;">
+      <!-- Review 1 -->
+      <div style="background:#fdf6ea; border:3px solid #f47b20; border-radius:20px; box-shadow:6px 6px 0 #f47b20; padding:26px; transform:rotate(-1deg);">
+        <div style="font:600 18px 'Mitr'; color:#f97316;">★★★★★</div>
+        <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">ซื้อรส BARBEQUE ไป 5 ถุง หมดในวันเดียว ต้องสั่งใหม่แล้ว 555</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— น้องเจได</div></sc-if>
+        <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">Bought 5 bags of BARBEQUE — gone in one day. Reordering already, lol</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— Jedi</div></sc-if>
+      </div>
+      <!-- Review 2 -->
+      <div style="background:#fdf6ea; border:3px solid #f47b20; border-radius:20px; box-shadow:6px 6px 0 #f47b20; padding:26px; transform:rotate(1deg);">
+        <div style="font:600 18px 'Mitr'; color:#f97316;">★★★★★</div>
+        <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">รสเกลือทะเลคือดีมาก กรอบจริง ไม่เลี่ยน ดูคลิปไปกินไปฟินสุด</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— พี่มายด์</div></sc-if>
+        <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">Sea salt is SO good. Actually crunchy, not greasy. Perfect with the videos.</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— Mind</div></sc-if>
+      </div>
+      <!-- Review 3 -->
+      <div style="background:#fdf6ea; border:3px solid #f47b20; border-radius:20px; box-shadow:6px 6px 0 #f47b20; padding:26px; transform:rotate(-1deg);">
+        <div style="font:600 18px 'Mitr'; color:#f97316;">★★★★★</div>
+        <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">เป็นแฟนช่องมา 8 ปี พอมีขนมออกมาก็ต้องจัดสิครับ ไม่ผิดหวัง!</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— บอสตั้น</div></sc-if>
+        <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">Fan of the channel for 8 years — of course I had to try the snacks. No regrets!</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— Boston</div></sc-if>
+      </div>
+      <!-- Review 4 -->
+      <div style="background:#fdf6ea; border:3px solid #f47b20; border-radius:20px; box-shadow:6px 6px 0 #f47b20; padding:26px; transform:rotate(1deg);">
+        <div style="font:600 18px 'Mitr'; color:#f97316;">★★★★★</div>
+        <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">ลองทั้งสองรสแล้ว ชอบ BARBEQUE มากกว่า กรอบนานสุด</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— พลอยไพลิน</div></sc-if>
+        <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">Tried both flavors, BBQ wins for me — stays crunchy the longest.</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— Pearl</div></sc-if>
+      </div>
+      <!-- Review 5 -->
+      <div style="background:#fdf6ea; border:3px solid #f47b20; border-radius:20px; box-shadow:6px 6px 0 #f47b20; padding:26px; transform:rotate(-1deg);">
+        <div style="font:600 18px 'Mitr'; color:#f97316;">★★★★★</div>
+        <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">สั่งมาแจกเพื่อนที่ทำงาน ทุกคนถามหาซื้อเพิ่มหมดเลยครับ</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— น้องเก่ง</div></sc-if>
+        <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">Brought a bag to work and everyone asked where to buy more.</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— Keng</div></sc-if>
+      </div>
+      <!-- Review 6 -->
+      <div style="background:#fdf6ea; border:3px solid #f47b20; border-radius:20px; box-shadow:6px 6px 0 #f47b20; padding:26px; transform:rotate(1deg);">
+        <div style="font:600 18px 'Mitr'; color:#f97316;">★★★★★</div>
+        <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">แพ็กเกจน่ารักมาก ถ่ายรูปลงไอจีสวยด้วย รสชาติก็ดีจริง</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— มิ้นท์ mint</div></sc-if>
+        <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">Packaging is so cute, looks great in photos, and the taste actually delivers.</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— Mint</div></sc-if>
+      </div>
+      <!-- Review 7 -->
+      <div style="background:#fdf6ea; border:3px solid #f47b20; border-radius:20px; box-shadow:6px 6px 0 #f47b20; padding:26px; transform:rotate(-1deg);">
+        <div style="font:600 18px 'Mitr'; color:#f97316;">★★★★★</div>
+        <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">ซื้อตามเนทมาทุกรส โนริสาหร่ายติดใจสุด กินเพลินๆ หมดถุงไม่รู้ตัว</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— พี่อูด</div></sc-if>
+        <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">Bought every flavor. Nori seaweed is my favorite — one bag disappears instantly.</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— Oud</div></sc-if>
+      </div>
+      <!-- Review 8 -->
+      <div style="background:#fdf6ea; border:3px solid #f47b20; border-radius:20px; box-shadow:6px 6px 0 #f47b20; padding:26px; transform:rotate(1deg);">
+        <div style="font:600 18px 'Mitr'; color:#f97316;">★★★★★</div>
+        <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">เจอที่ 7-11 ใกล้านบ้าน หยิบมาเลย เซ็นส์นี้คือเป็นของหนูเลย</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— น้องฟิว</div></sc-if>
+        <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:400 17px/1.7 'Anuphan'; margin:14px 0 18px; color:#3d3227;">Spotted it at the 7-Eleven near my house and grabbed it. This one is a staple now.</div><div style="font:600 16px 'Mitr'; color:#f47b20;">— Fiw</div></sc-if>
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+</sc-if>
+
+<!-- ================= TEAM ================= -->
+<sc-if value="{{ isTeam }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Team" style="position:relative; background:#f4ead9; overflow:hidden;">
+  <div style="position:absolute; inset:0; background-image:url('uploads/web-team-doodle-bg.webp'); background-size:100% auto; background-repeat:repeat-y; background-position:top center; pointer-events:none; z-index:0;"></div>
+  <div class="mmn-team-wrap" style="position:relative; padding:32px 24px; max-width:1160px; margin:0 auto;">
+  <div class="mmn-box" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:16px 8px; max-width:1150px; margin:0 auto 28px;">
+  <div class="mmn-sec-head" style="text-align:center; padding:20px 48px;">
+    <div class="mmn-h1" style="font:700 64px 'Mitr';">{{ t.teamTitle }}</div>
+    <div style="font:400 19px 'Anuphan'; color:#6b5d4f; margin-top:10px; max-width:600px; margin-left:auto; margin-right:auto;">{{ t.teamSub }}</div>
+  </div>
+  </div>
+  <div class="mmn-box" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:24px 8px 24px; max-width:1150px; margin:0 auto 40px;">
+  <div class="mmn-nate" style="display:flex; align-items:flex-start; gap:50px; flex-wrap:wrap; padding:0 40px; max-width:1100px; margin:0 auto;">
+    <div class="mmn-nate-card" style="display:flex; flex-direction:column; align-items:center; gap:14px; width:280px; flex-shrink:0;">
+      <div style="background:#fff; border:4px solid #fbbf24; border-radius:22px; box-shadow:0 0 0 3px #292018, 0 0 45px 8px rgba(251,191,36,0.55), 10px 10px 0 #fbbf24; overflow:hidden; width:100%;">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018;">
+          <img src="uploads/team-nate-ceo.webp" alt="Nate" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+          <div style="position:absolute; bottom:12px; right:12px; width:44px; height:44px; border-radius:50%; background:#fbbf24; border:2px solid #292018; display:flex; align-items:center; justify-content:center; font-size:18px; cursor:pointer; box-shadow:2px 2px 0 #292018;" onClick="{{ openNateModal }}">▶</div>
+          <sc-if value="{{ nateInline }}" hint-placeholder-val="{{ false }}">
+            <div style="position:absolute; inset:0; background:#000; z-index:4;">
+              <video src="uploads/team-nate-video.mp4" controls="" autoplay="" playsinline="" preload="auto" style="width:100%; height:100%; object-fit:contain; display:block;"></video>
+              <button type="button" aria-label="ปิดวิดีโอ" onClick="{{ closeNateInline }}" style="position:absolute; top:10px; right:10px; width:36px; height:36px; border-radius:50%; background:#fff; border:2px solid #292018; font:700 16px 'Mitr'; color:#292018; display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0;">✕</button>
+            </div>
+          </sc-if>
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <div style="font:700 22px 'Mitr';">My Mate Nate</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">CEO / Executive Director</div>
+          
+          <div style="margin-top:16px; padding-top:14px; border-top:2px dashed #e5d5bb; text-align:left;">
+            <div style="font:600 13px 'Mitr'; color:#b8a288; text-align:center; letter-spacing:1px;">{{ t.followersTitle }}</div>
+            <div style="display:flex; align-items:baseline; justify-content:center; gap:6px; margin:6px 0 12px;">
+              <div style="font:700 30px 'Mitr'; color:#f97316;">27.2M</div>
+              <div style="font:500 13px 'Anuphan'; color:#6b5d4f;">{{ t.followersTotal }}</div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <a href="https://www.youtube.com/MyMateNate" target="_blank" style="display:flex; align-items:center; gap:10px; color:#292018;" style-hover="color:#dc2626;">
+                <div style="width:28px; height:28px; background:#ff0000; border-radius:6px; display:flex; align-items:center; justify-content:center; color:#fff; font:700 11px 'Mitr'; flex-shrink:0;">▶</div>
+                <div style="font:500 14px 'Anuphan'; flex:1;">YouTube</div>
+                <div style="font:700 15px 'Mitr';">15.6M</div>
+              </a>
+              <a href="https://www.facebook.com/mymatenate" target="_blank" style="display:flex; align-items:center; gap:10px; color:#292018;" style-hover="color:#1877f2;">
+                <div style="width:28px; height:28px; flex-shrink:0; display:flex; align-items:center; justify-content:center;"><img src="uploads/logo-facebook.webp" alt="Facebook" style="width:100%; height:100%; object-fit:contain; transform:scale(1.12);"></div>
+                <div style="font:500 14px 'Anuphan'; flex:1;">Facebook</div>
+                <div style="font:700 15px 'Mitr';">4.6M</div>
+              </a>
+              <a href="https://www.tiktok.com/@realmymatenate?lang=en" target="_blank" style="display:flex; align-items:center; gap:10px; color:#292018;" style-hover="color:#f97316;">
+                <div style="width:28px; height:28px; flex-shrink:0; display:flex; align-items:center; justify-content:center;"><img src="uploads/logo-tiktok.webp" alt="TikTok" style="width:100%; height:100%; object-fit:contain; transform:scale(1.55);"></div>
+                <div style="font:500 14px 'Anuphan'; flex:1;">TikTok</div>
+                <div style="font:700 15px 'Mitr';">5.7M</div>
+              </a>
+              <a href="https://www.instagram.com/mymatenate/?hl=en" target="_blank" style="display:flex; align-items:center; gap:10px; color:#292018;" style-hover="color:#dc2626;">
+                <div style="width:28px; height:28px; flex-shrink:0; display:flex; align-items:center; justify-content:center;"><img src="uploads/web-logo-instagram.webp" alt="Instagram" style="width:100%; height:100%; object-fit:contain;"></div>
+                <div style="font:500 14px 'Anuphan'; flex:1;">Instagram</div>
+                <div style="font:700 15px 'Mitr';">1.3M</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mmn-nate-bio" style="flex:1; min-width:300px;">
+      <div style="display:inline-block; background:#fbbf24; font:600 15px 'Mitr'; padding:6px 16px; border-radius:99px; border:2px solid #292018; transform:rotate(-2deg); margin-bottom:16px;">{{ t.founderBadge }}</div>
+      <div class="mmn-bio" style="font:400 21px/1.8 'Anuphan'; color:#6b5d4f; margin-top:14px; text-wrap:pretty;">{{ t.nateBio }}</div>
+    </div>
+  </div>
+  <sc-if value="{{ nateModalOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position:fixed; inset:0; background:rgba(41,32,24,0.75); z-index:100; display:flex; align-items:center; justify-content:center; padding:24px;" onClick="{{ closeNateModal }}">
+      <div style="max-width:720px; width:100%;" onClick="{{ stopProp }}">
+        <div style="display:flex; justify-content:flex-end; margin-bottom:8px;">
+          <div style="width:36px; height:36px; border-radius:50%; background:#fff; display:flex; align-items:center; justify-content:center; font:700 18px 'Mitr'; cursor:pointer;" onClick="{{ closeNateModal }}">✕</div>
+        </div>
+        <video src="uploads/team-nate-video.mp4" controls="" autoplay="" playsinline="" preload="auto" style="width:100%; max-height:82vh; object-fit:contain; background:#000; border-radius:20px; border:4px solid #fbbf24; box-shadow:0 0 45px 8px rgba(251,191,36,0.4); display:block;"></video>
+      </div>
+    </div>
+  </sc-if>
+  </div>
+  <div class="mmn-px" style="padding:0 48px 40px;">
+    <div class="mmn-zone" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:30px 20px 34px; max-width:1150px; margin:0 auto;">
+    <div style="font:700 26px 'Mitr'; text-align:center; margin-bottom:24px; color:#f97316;">{{ t.actorsCameraZone }}</div>
+    <div class="mmn-people" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,260px)); justify-content:center; gap:32px; max-width:1100px; margin:0 auto;">
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-coach-nay.webp" alt="Coach Nay" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Coach Nay</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Coach Nay</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-boy.webp" alt="Boy" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Boy</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Boy</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-pure-v2.webp" alt="Pure" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Pure</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Pure</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-chappy.webp" alt="Chappy" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Chappy</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Chappy</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-albert-v2.webp" alt="Albert" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Albert</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Albert</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-gamefedx-v2.webp" alt="Gamefedx" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Gamefedx</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor, Camera</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Gamefedx</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Actor, Camera</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-aon-v2.webp" alt="Aon" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Aon</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;"><span class="r-full">Head of Camera Team</span><span class="r-short">Head of Camera</span></div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Aon</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;"><span class="r-full">Head of Camera Team</span><span class="r-short">Head of Camera</span></div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-poom-v2.webp" alt="Poom" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Poom</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Sound Recording</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Poom</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Sound Recording</div></sc-if>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="mmn-zone" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:30px 20px 6px; max-width:1150px; margin:0 auto 40px;">
+    <div style="font:700 26px 'Mitr'; text-align:center; margin-bottom:24px; color:#f97316;">{{ t.editorZone }}</div>
+    <div class="mmn-people" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,260px)); justify-content:center; gap:32px; max-width:1100px; margin:0 auto 48px;">
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-euro-v2.webp" alt="Euro" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Euro</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Lead Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Euro</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Lead Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-aza-v2.webp" alt="Asa" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Asa</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Lead Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Asa</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Lead Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-nat.webp" alt="Nut" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Nut</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Nut</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-far-v2.webp" alt="Far" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Far</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Far</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-justre-v2.webp" alt="Justre" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Justre</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Justre</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-mark.webp" alt="Mark" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Mark</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Mark</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-start-v5.webp" alt="Start" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Start</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Start</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-tim.webp" alt="Tim" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Tim</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Tim</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-peesadut.webp" alt="Peesadut" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Peesadut</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Peesadut</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-tae.webp" alt="Tae" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Tae</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Tae</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-rit.webp" alt="Rit" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Rit</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Rit</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-pangfun.webp" alt="Pangfun" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Pangfun</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Pangfun</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Editor</div></sc-if>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="mmn-zone" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:30px 20px 6px; max-width:1150px; margin:0 auto 40px;">
+    <div style="font:700 26px 'Mitr'; text-align:center; margin-bottom:24px; color:#f97316;">{{ t.graphicZone }}</div>
+    <div class="mmn-people" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,260px)); justify-content:center; gap:32px; max-width:1100px; margin:0 auto 48px;">
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-aom.webp" alt="Aom" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Aom</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Graphic Design</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Aom</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Graphic Design</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-tum.webp" alt="Tum" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Tum</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;"><span class="r-full">Head of Graphic Design</span><span class="r-short">Head of Graphic</span></div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Tum</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;"><span class="r-full">Head of Graphic Design</span><span class="r-short">Head of Graphic</span></div></sc-if>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="mmn-zone" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:30px 20px 6px; max-width:1150px; margin:0 auto 40px;">
+    <div style="font:700 26px 'Mitr'; text-align:center; margin-bottom:24px; color:#f97316;">{{ t.creativeZone }}</div>
+    <div class="mmn-people" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,260px)); justify-content:center; gap:32px; max-width:1100px; margin:0 auto 48px;">
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-golf-v2.webp" alt="Golf" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Golf</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;"><span class="r-full">Creative, Prop Master</span><span class="r-short">Creative, Props</span></div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Golf</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;"><span class="r-full">Creative, Prop Master</span><span class="r-short">Creative, Props</span></div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-ice-v2.webp" alt="Ice" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Ice</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;"><span class="r-full">Creative, Prop Master</span><span class="r-short">Creative, Props</span></div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Ice</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;"><span class="r-full">Creative, Prop Master</span><span class="r-short">Creative, Props</span></div></sc-if>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="mmn-zone" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:30px 20px 34px; max-width:1150px; margin:0 auto 40px;">
+    <div style="font:700 26px 'Mitr'; text-align:center; margin-bottom:24px; color:#f97316;">{{ t.managementZone }}</div>
+    <div class="mmn-people" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,260px)); justify-content:center; gap:32px; max-width:1100px; margin:0 auto;">
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-pae.webp" alt="Pae" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Pae</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Accountant</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Pae</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Accountant</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-lek-v2.webp" alt="LECK" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">LECK</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Secretary</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">LECK</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Secretary</div></sc-if>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="mmn-zone" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:30px 20px 34px; max-width:1150px; margin:0 auto;">
+    <div style="font:700 26px 'Mitr'; text-align:center; margin-bottom:24px; color:#f97316;">{{ t.snaxxZone }}</div>
+    <div class="mmn-people" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,260px)); justify-content:center; gap:32px; max-width:1100px; margin:0 auto;">
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-bee.webp" alt="Bee" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Bee</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Product Manager</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Bee</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Product Manager</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-taebro.webp" alt="Taebro" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Taebro</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Content Creator</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Taebro</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Content Creator</div></sc-if>
+        </div>
+      </div>
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-beam.webp" alt="Beam" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Beam</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Sales &amp; Marketing</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Beam</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Sales &amp; Marketing</div></sc-if>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="mmn-zone" style="background:#fdf6ea; border:3px solid #292018; border-radius:28px; box-shadow:8px 8px 0 #f47b20; padding:30px 20px 34px; max-width:1150px; margin:40px auto 0;">
+    <div style="font:700 26px 'Mitr'; text-align:center; margin-bottom:24px; color:#f97316;">{{ t.cleaningZone }}</div>
+    <div class="mmn-people" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,260px)); justify-content:center; gap:32px; max-width:1100px; margin:0 auto;">
+      <div style="background:#fff; border:3px solid #292018; border-radius:20px; box-shadow:7px 7px 0 #f97316; overflow:hidden; transform:rotate(-1deg);">
+        <div style="position:relative; aspect-ratio:3/4; background:#292018; border-bottom:3px solid #292018; overflow:hidden; display:flex; align-items:center; justify-content:center;">
+          <img src="uploads/team-jaepa.webp" alt="Jae Pa" style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+        <div style="padding:16px 18px 20px; text-align:center;">
+          <sc-if value="{{ isThLang }}" hint-placeholder-val="{{ true }}"><div style="font:700 22px 'Mitr';">Jae Pa</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Housekeeper</div></sc-if>
+          <sc-if value="{{ !isThLang }}" hint-placeholder-val="{{ false }}"><div style="font:700 22px 'Mitr';">Jae Pa</div><div class="mmn-role" style="display:inline-block; font:600 15px 'Mitr'; color:#fff; background:#f97316; padding:4px 14px; border-radius:99px; margin-top:8px;">Housekeeper</div></sc-if>
+        </div>
+      </div>
+    </div>
+    </div>
+
+  </div>
+  </div>
+</div>
+
+</sc-if>
+
+<!-- ================= CONTACT ================= -->
+<sc-if value="{{ isContact }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Contact">
+  <div class="mmn-sec-head" style="text-align:center; padding:60px 48px 50px;">
+    <div class="mmn-h1" style="font:700 64px 'Mitr';">{{ t.contactTitle }}</div>
+    <div style="font:400 19px 'Anuphan'; color:#6b5d4f; margin-top:10px;">{{ t.contactSub }}</div>
+  </div>
+  <div class="mmn-px" style="display:flex; gap:40px; flex-wrap:wrap; padding:0 48px 80px; max-width:1100px; margin:0 auto;">
+    <div class="mmn-contact-col" style="flex:1; min-width:280px; display:flex; flex-direction:column; gap:24px;">
+      <div class="mmn-card" style="background:#fbbf24; border:2px solid #292018; border-radius:20px; box-shadow:5px 5px 0 #292018; padding:30px;">
+        <div style="font:400 17px/1.7 'Anuphan'; margin-top:10px;">{{ t.bizBody }}</div>
+        <div onClick="{{ copyEmail }}" style="display:inline-block; margin-top:16px; margin-right:10px; background:#292018; color:#fff; font:600 15px 'Mitr'; padding:9px 22px; border-radius:99px; border:2px solid #292018; cursor:pointer;">{{ emailBtnLabel }}</div>
+        <a href="https://linktr.ee/mysnaxxshop?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnKBMqEzJ5-VzvZzfHI3brrtabkyVdOO6aeVImfkMDyo31Fir6pQaJ0RgzUAI_aem_hhhIkD8Ot-LImoXX7mqzUQ" target="_blank" style="display:inline-block; margin-top:16px; background:#dc2626; color:#fff; font:600 15px 'Mitr'; padding:9px 22px; border-radius:99px; border:2px solid #292018; cursor:pointer;">MySnaxx Shop</a>
+      </div>
+      <div class="mmn-card" style="background:#fff; border:2px solid #292018; border-radius:20px; box-shadow:5px 5px 0 #292018; padding:30px;">
+        <div style="font:600 22px 'Mitr';">{{ t.followTitle }} / {{ t.bizTitle }}</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
+          <a href="https://www.youtube.com/MyMateNate" target="_blank" style="background:#dc2626; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; border:2px solid #292018;">YouTube</a>
+          <a href="https://www.tiktok.com/@realmymatenate?lang=en" target="_blank" style="background:#292018; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; cursor:pointer;">TikTok</a>
+          <a href="https://www.instagram.com/mymatenate/?hl=en" target="_blank" style="background:#f97316; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; border:2px solid #292018; cursor:pointer;">Instagram</a>
+          <a href="https://www.facebook.com/mymatenate" target="_blank" style="background:#1877f2; color:#fff; font:600 15px 'Mitr'; padding:9px 20px; border-radius:99px; border:2px solid #292018; cursor:pointer;">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</sc-if>
+</div>
+
+
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;defaultLang&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;th&quot;, &quot;en&quot;], &quot;default&quot;: &quot;th&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;ภาษา&quot; }
+}">
+class Component extends DCLogic {
+  state = { page: 'home', lang: null, slide: 0, progress: 0, paused: false, nateModalOpen: false, shopSlide: 0, shopProgress: 0, shopPaused: false, emailCopied: false };
+  // Shop page banner slideshow (หน้าร้านค้า) — add/remove entries here; each needs a real file in uploads/
+  shopSlideImgs = [
+    { src: 'uploads/shop-banner-1-flavors.webp', alt: 'MySnaxx ทุกรส' },
+    { src: 'uploads/shop-banner-3-flavors4.webp', alt: 'MySnaxx' },
+    { src: 'uploads/shop-banner-4-jelly.webp', alt: 'MySnaxx BARBEQUE' },
+    { src: 'uploads/shop-banner-5-nate-jelly.webp', alt: 'MySnaxx SEA SALT' },
+  ];
+  // Home hero slideshow (สไลด์หน้าแรก) — same pattern, separate cycle
+  slideImgs = [
+    { src: 'uploads/hero-1-tour.webp', alt: '1.Tour' },
+    { src: 'uploads/hero-2-boxing-v2.webp', alt: '2.Thai boxing' },
+    { src: 'uploads/hero-3-mount.webp', alt: '3.Mount' },
+    { src: 'uploads/hero-4-marathon.webp', alt: '4.Marathon' },
+    { src: 'uploads/web-hero-5-trip.webp', alt: '5.Trip' },
+  ];
+  SLIDE_MS = 4000;
+  componentDidMount() {
+    this._start = Date.now();
+    this._shopStart = Date.now();
+    this._timer = setInterval(() => {
+      if (this.state.paused) { this._start = Date.now() - (this.state.progress * this.SLIDE_MS); return; }
+      const elapsed = Date.now() - this._start;
+      if (elapsed >= this.SLIDE_MS) {
+        this._start = Date.now();
+        this.setState(s => ({ slide: (s.slide + 1) % this.slideImgs.length, progress: 0 }));
+      } else {
+        this.setState({ progress: elapsed / this.SLIDE_MS });
+      }
+      if (this.state.shopPaused) { this._shopStart = Date.now() - (this.state.shopProgress * this.SLIDE_MS); return; }
+      const shopElapsed = Date.now() - (this._shopStart || this._start);
+      if (shopElapsed >= this.SLIDE_MS) {
+        this._shopStart = Date.now();
+        this.setState(s => ({ shopSlide: (s.shopSlide + 1) % this.shopSlideImgs.length, shopProgress: 0 }));
+      } else {
+        this.setState({ shopProgress: shopElapsed / this.SLIDE_MS });
+      }
+    }, 60);
+  }
+  componentWillUnmount() {
+    clearInterval(this._timer);
+  }
+  T = {
+    th: {
+      navHome: 'หน้าแรก', navShop: 'ร้านค้า', navTeam: 'ทีมงาน', navContact: 'ติดต่อ',
+      heroKicker: 'MY MATE NATE & TEAM',
+      heroTitle1: 'แก๊งเพื่อนซี้', heroTitle2: 'ตัวจริง',
+      heroSub: 'เบื้องหลังทุกคลิปฮาๆ คือแก๊งเพื่อนที่สนุกด้วยกันมาตั้งแต่วันแรก มาทำความรู้จักพวกเรากัน แล้วเดี๋ยวค่อยไปดูของสนุกๆ ต่อ',
+      ctaMeet: 'รู้จักแก๊งเรา', ctaYt: 'ช่อง YouTube',
+      statSubs: 'ผู้ติดตาม YouTube', statViews: 'ยอดวิวรวม', statVideos: 'วิดีโอ', statSince: 'เริ่มต้นตำนาน',
+      buyVia: 'สั่งซื้อ',
+      reviewsTitle: 'แฟนๆ ว่าไงบ้าง',
+      galleryTitle: 'แกลเลอรี MySnaxx', gallerySub: 'เลือกรสที่ใช่ แล้วฟินได้เลย', shopTitle: 'ร้านค้า', shopSub: 'ของแท้จากช่อง My Mate Nate ทุกชิ้น', catAll: 'ทั้งหมด',
+      teamTitle: 'ทีมงานของเรา', teamSub: 'เบื้องหลังทุกคลิปฮาๆ และขนมทุกถุง คือทีมนี้', actorsCameraZone: 'Our Team',sZone: 'นักแสดง',
+      editorZone: 'ทีมตัดต่อ', graphicZone: 'ทีม Graphic Design', cameraZone: 'ทีมกล้อง', creativeZone: 'ทีมครีเอทีฟ', snaxxZone: 'ทีม MySnaxx', cleaningZone: 'ทีมทำความสะอาด', managementZone: 'ทีมผู้จัดการ',
+      founderBadge: 'ผู้ก่อตั้ง', photoSoon: 'รูปเร็วๆ นี้', positionLabel: 'ตำแหน่ง',
+      followersTitle: 'ผู้ติดตามรวม', followersTotal: 'Followers',
+      nateBio: 'เนทเดินทางมาไทยครั้งแรกตอนอายุ 19 ปี ก่อนเริ่มสร้างช่อง My Mate Nate เมื่อวันที่ 8 ธันวาคม 2014 และย้ายมาตั้งรกรากที่กรุงเทพฯ ในปี 2015 นับจากนั้นก็ทำคลิปในไทยมาต่อเนื่องจนถึงวันนี้ เนท (Nathan Bartling) ลงชกมวยสมัครเล่น/exhibition มาหลายไฟต์ ทั้งเวที Idol Fight Thailand, Kingpyn Boxing ที่ลอนดอน และ Misfits Boxing — ผลงานมีทั้งแพ้ชนะ แต่ที่ทุกครั้งเหมือนกันคือความมุ่งมั่นและมู้ดสนุกแบบเนท นอกจากขึ้นชกเอง เนทยังเป็นผู้จัดงาน "Idol Games Thailand" ศึกชกมวยของครีเอเทอร์ไทย ซึ่งจัดที่สนามมวยลุมพินีมาแล้วหลายครั้ง โดยมี MySnaxx เป็นสปอนเซอร์หลัก',
+      contactTitle: 'ติดต่อเรา', contactSub: 'ทักมาได้เลย ทีมงานตอบเอง!',
+      bizTitle: 'ติดต่องาน', bizBody: 'สนใจร่วมงาน โฆษณา หรือรับ MySnaxx ไปขาย — ส่งรายละเอียดมาที่อีเมลด้านล่าง เดี๋ยวทีมงานติดต่อกลับ',
+      followTitle: 'ช่องทางการติดตาม',
+    },
+    en: {
+      navHome: 'Home', navShop: 'Shop', navTeam: 'Team', navContact: 'Contact',
+      heroKicker: 'MY MATE NATE & TEAM',
+      heroTitle1: 'Meet the', heroTitle2: 'real crew',
+      heroSub: 'Behind every hilarious video is a gang of friends who\u2019ve had fun together since day one. Get to know us first — the good stuff can wait.',
+      ctaMeet: 'Meet the crew', ctaYt: 'YouTube channel',
+      statSubs: 'YouTube subscribers', statViews: 'Total views', statVideos: 'Videos', statSince: 'The legend began',
+      buyVia: 'How to buy',
+      reviewsTitle: 'What fans say',
+      galleryTitle: 'MySnaxx Gallery', gallerySub: 'Pick your flavor and crunch away', shopTitle: 'Shop', shopSub: 'Everything official, straight from the My Mate Nate team', catAll: 'All',
+      teamTitle: 'Our team', teamSub: 'Behind every video and every bag of chips is this crew', actorsCameraZone: 'Our Team',
+      editorZone: 'Editors', graphicZone: 'Graphic Design', cameraZone: 'Camera Team', creativeZone: 'Creative Team', snaxxZone: 'MySnaxx Team', cleaningZone: 'Cleaning Team', managementZone: 'Management Team',
+      founderBadge: 'Founder', photoSoon: 'Photo soon', positionLabel: 'Position',
+      followersTitle: 'TOTAL FOLLOWERS', followersTotal: 'Followers',
+      nateBio: 'Nate first came to Thailand at age 19, then started the My Mate Nate channel on December 8, 2014, and moved to Bangkok in 2015. He has been making videos in Thailand ever since. Nate (Nathan Bartling) has taken on several amateur/exhibition boxing bouts — including Idol Fight Thailand, Kingpyn Boxing in London, and Misfits Boxing. Wins and losses both, but always with the same fun-first energy. Beyond fighting himself, Nate also runs "Idol Games Thailand," a creator boxing event held at the legendary Lumpinee Stadium multiple times, with MySnaxx as lead sponsor.',
+      contactTitle: 'Contact us', contactSub: 'Say hi — the team answers personally!',
+      bizTitle: 'Business', bizBody: 'Interested in partnerships, ads, or selling MySnaxx? Email us the details and we\u2019ll get back to you.',
+      followTitle: 'Follow us',
+    },
+  };
+  go(page) { this.setState({ page, menuOpen: false }); window.scrollTo(0, 0); }
+  renderVals() {
+    const lang = this.state.lang ?? (this.props.defaultLang ?? 'th');
+    const t = this.T[lang];
+    const page = this.state.page;
+    const navStyle = (p) => Object.assign({ padding: '6px 18px', borderRadius: 99, cursor: 'pointer', flexShrink: 0 },
+      page === p ? { background: '#f97316', color: '#fff' } : {});
+    const langStyle = (l) => Object.assign({ padding: '5px 13px', cursor: 'pointer' },
+      lang === l ? { background: '#292018', color: '#fdf4e7' } : {});
+    const th = lang === 'th';
+
+    const slide = this.state.slide;
+    const CIRC = 2 * Math.PI * 7;
+    const slideStyles = {};
+    this.slideImgs.forEach((_, i) => {
+      slideStyles['s' + i] = `position:absolute; inset:0; opacity:${i === slide ? 1 : 0}; transition:opacity 0.8s ease; pointer-events:${i === slide ? 'auto' : 'none'};`;
+    });
+    const heroDots = this.slideImgs.map((_, i) => ({
+      active: i === slide,
+      wrapStyle: `width:18px; height:18px; cursor:pointer; display:flex; align-items:center; justify-content:center;`,
+      dotStyle: `width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,0.6);`,
+      circumference: CIRC,
+      offset: CIRC * (1 - this.state.progress),
+      onClick: () => { this._start = Date.now(); this.setState({ slide: i, progress: 0 }); },
+    }));
+    return {
+      heroDots, ...slideStyles,
+      togglePause: () => this.setState(s => ({ paused: !s.paused })),
+      pauseIcon: this.state.paused ? '▶' : 'll',
+      ...Object.fromEntries(this.shopSlideImgs.flatMap((_, i) => [['shopSlideOpacity' + i, this.state.shopSlide === i ? 1 : 0], ['shopSlidePointer' + i, this.state.shopSlide === i ? 'auto' : 'none']])),
+      shopDots: this.shopSlideImgs.map((_, i) => ({
+        active: i === this.state.shopSlide,
+        wrapStyle: `width:18px; height:18px; cursor:pointer; display:flex; align-items:center; justify-content:center;`,
+        dotStyle: `width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,0.6);`,
+        circumference: 2 * Math.PI * 7,
+        offset: (2 * Math.PI * 7) * (1 - this.state.shopProgress),
+        onClick: () => { this._shopStart = Date.now(); this.setState({ shopSlide: i, shopProgress: 0 }); },
+      })),
+      toggleShopPause: () => this.setState(s => ({ shopPaused: !s.shopPaused })),
+      shopPauseIcon: this.state.shopPaused ? '▶' : 'll',
+      copyEmail: () => {
+        try { navigator.clipboard.writeText('mymatenatestudio@gmail.com').catch(() => {}); } catch (e) {}
+        clearTimeout(this._emailTimer);
+        this.setState(() => ({ emailCopied: true }));
+        this._emailTimer = setTimeout(() => this.setState(() => ({ emailCopied: false })), 1800);
+      },
+      emailBtnLabel: this.state.emailCopied ? (th ? 'คัดลอกแล้ว! ✓' : 'Copied! ✓') : 'Email',
+      isThLang: th, badgeBestseller: th ? 'ขายดี 🔥' : 'Best seller 🔥', badgeNew: th ? 'ใหม่ 🆕' : 'New 🆕',
+      t,
+      nateModalOpen: this.state.nateModalOpen,
+      openNateModal: () => { let small = false; try { small = window.matchMedia('(max-width: 768px)').matches; } catch (e) {} this.setState(small ? { nateInline: true } : { nateModalOpen: true }); },
+      nateInline: !!this.state.nateInline,
+      closeNateInline: () => this.setState({ nateInline: false }),
+      closeNateModal: () => this.setState({ nateModalOpen: false }),
+      stopProp: (e) => e.stopPropagation(),
+      isHome: page === 'home', isShop: page === 'shop', isTeam: page === 'team', isContact: page === 'contact',
+      navHomeStyle: navStyle('home'), navShopStyle: navStyle('shop'), navTeamStyle: navStyle('team'), navContactStyle: navStyle('contact'),
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })), menuOpen: !!this.state.menuOpen, menuIcon: this.state.menuOpen ? '✕' : '☰', menuLabel: this.state.menuOpen ? 'ปิดเมนู' : 'เปิดเมนู',
+      goHome: () => this.go('home'), goShop: () => this.go('shop'), goTeam: () => this.go('team'), goContact: () => this.go('contact'),
+      buyNow: () => window.open('https://linktr.ee/mysnaxxshop?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnKBMqEzJ5-VzvZzfHI3brrtabkyVdOO6aeVImfkMDyo31Fir6pQaJ0RgzUAI_aem_hhhIkD8Ot-LImoXX7mqzUQ', '_blank'),
+      thBtnStyle: langStyle('th'), enBtnStyle: langStyle('en'),
+      langTh: () => this.setState({ lang: 'th' }), langEn: () => this.setState({ lang: 'en' }),
+    };
+  }
+}
+</script>
+</body>
+</html>
